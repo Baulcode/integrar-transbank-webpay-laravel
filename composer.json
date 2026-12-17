@@ -1,14 +1,22 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "laravel/laravel",
+    "name": "baulcode/integrar-transbank-webpay-laravel",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
+    "description": "Integrar Transbank WebPay en Laravel: guía completa (Webpay Plus con el SDK oficial)",
+    "keywords": [
+        "laravel",
+        "transbank",
+        "webpay",
+        "webpay-plus",
+        "pagos",
+        "chile"
+    ],
     "license": "MIT",
     "require": {
         "php": "^8.3",
         "laravel/framework": "^13.17",
-        "laravel/tinker": "^3.0"
+        "laravel/tinker": "^3.0",
+        "transbank/transbank-sdk": "^5.1"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -24,7 +32,10 @@
             "App\\": "app/",
             "Database\\Factories\\": "database/factories/",
             "Database\\Seeders\\": "database/seeders/"
-        }
+        },
+        "files": [
+            "app/Support/helpers.php"
+        ]
     },
     "autoload-dev": {
         "psr-4": {

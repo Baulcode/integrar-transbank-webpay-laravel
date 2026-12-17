@@ -52,6 +52,15 @@ return [
 
     'channels' => [
 
+        // Auditoría de pagos Webpay Plus: sin credenciales ni tokens completos.
+        'transbank' => [
+            'driver' => 'daily',
+            'path' => storage_path('logs/transbank.log'),
+            'level' => env('LOG_LEVEL', 'debug'),
+            'days' => 90,
+            'replace_placeholders' => true,
+        ],
+
         'stack' => [
             'driver' => 'stack',
             'channels' => explode(',', (string) env('LOG_STACK', 'single')),
